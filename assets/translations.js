@@ -9,8 +9,8 @@ window.TRANSLATIONS = {
 한국전파진흥협회 XR 그래픽 아티스트 수료 2021.04 ~ 2021.08<br>
 메디치 교육센터 VR/AR/MR 융합콘텐츠 개발자 과정 수료 2020.05 ~ 2020.11`,
 
-    'cv.awards': `2027 「미반사체 — 웅디」 혼합현실 설치 (in progress), 제주<br>
-2026 「WOONGDEE: Still Here, Unreflected」 AI 애니메이션 단편, 4'20", 감독 윤수련 — 해외 영화제 출품 중<br>
+    'cv.awards': `2027 「미반사체 — 웅디」 혼합현실 설치 (비공개 / in progress)<br>
+2026 「WOONGDEE: Still Here, Unreflected」 AI 애니메이션 단편, 4'20", 감독 윤수련 — ANIMA-KECH · The AI in Anime · Video Hackers 선정<br>
 2026– Gitxsan VR 교육 프로젝트, BC, Canada<br>
 2025.10 제64회 탐라문화제 특별전 「자연과 신성(Nature and Divinity)」 참여작가(팀 스톤콜렉티브), 언노운무브먼트스튜디오, 제주 — 제주특별자치도·UNITAR 제주국제연수센터·유네스코<br>
 2025 에피스페이스 이중섭거리 WebAR 투어 기획·개발·운영, 윤수련 — 제주 예비관광벤처 선정<br>
@@ -45,8 +45,13 @@ ETRI 시각-청각 변환기술 적용 시나리오 분석 및 형상화 연구�
     'work_woongdee.credit': `2026 · AI 애니메이션 단편 · 4'20" · 무대사<br>감독 윤수련 · 제작 Epispace`,
     'work_woongdee.synopsis': `방향을 잃은 사람이 비 오는 도시의 웅덩이에서, 카메라를 통해서만 보이는 빛 ‘웅디’를 만난다. 웅디는 제주 바다에서 수증기로 건너온 존재로, 사람들이 잊고 간 것들을 수면 아래에서 지키며 주인을 기다린다. 잃어버린 풍선을 아이에게 돌려주는 웅디를 따라가며 그는 자신이 사랑했던 것—스쳐 가는 빛을 붙잡는 기쁨—을 다시 떠올리고, 웅디는 더 이상 필요 없어진 순간 조용히 옅어진다.`,
     'work_woongdee.note': `제작 노트: 생성형 AI는 창작자가 주도하는 보조 도구로 사용했다. 세계관·구성·연출·편집은 작가 윤수련.`,
-    'work_unreflected.line': `수면 위에서만 만나는 혼합현실 설치 — 1부 비자림 현장 작업(2027.7), 2부 제주 전시(2027.10)`,
-    'work_unreflected.body': `사라진 것이 아니라, 아직 비치지 않은 것이다. 밴쿠버 169.5일의 비와 비자림, 두 수면에서 정체성을 시험한다.<br><br>웅덩이는 다섯이다. 바다, 도시, 숲, 사람, 거울. 휴대폰 WebAR로 수면을 비추면 웅디가 보인다. 물건을 건져 앞사람의 문장을 읽고 돌려보낸 뒤, 마지막 거울 웅덩이에서 자기 얼굴을 보고 한 문장을 남긴다.<br><br>기술은 도구가 아니라 제약이다. 웅디는 카메라를 통해서만 보이고, 화면을 내리면 사라진다.`,
+    'work_woongdee.festivals': `<strong>공식 선정 3곳</strong><br>
+ANIMA-KECH — 모로코 마라케시 · AI Animation · 11/10 선정, 12/18–19 개최<br>
+The AI in Anime — 미국 라스베이거스 · Anime · 11/20 상영<br>
+Video Hackers Film Festival — 이탈리아 · AI<br>
+공식 계정: <a href="https://www.instagram.com/0oo00oog/" target="_blank" rel="noopener noreferrer">@0oo00oog</a>`,
+    'work_unreflected.line': `Coming soon.`,
+    'work_unreflected.body': `이 프로젝트의 상세 내용은 아직 공개하지 않습니다.`,
 
     /* ── work1 : Opaque Gaze ──────────────────────────── */
     'work1.meta': `<b>개발기간:</b> 2021.7.20 ~ 2021.11.6 (110일)<br>
@@ -255,8 +260,8 @@ Sungshin Women's University, B.F.A. in Sculpture 2012.02 ~ 2018.02<br>
 Korea Radio Promotion Association, XR Graphic Artist Certificate 2021.04 ~ 2021.08<br>
 Medici Education Center, VR/AR/MR Convergent Content Developer Program 2020.05 ~ 2020.11`,
 
-    'cv.awards': `2027 「The Unreflected — Woongdee」 mixed-reality installation (in progress), Jeju. Sooryun Yoon<br>
-2026 「WOONGDEE: Still Here, Unreflected」 AI animation short, 4'20", directed by Sooryun Yoon — international festival submissions in progress<br>
+    'cv.awards': `2027 「The Unreflected — Woongdee」 mixed-reality installation (private / in progress)<br>
+2026 「WOONGDEE: Still Here, Unreflected」 AI animation short, 4'20", directed by Sooryun Yoon — selected by ANIMA-KECH, The AI in Anime, Video Hackers<br>
 2026– Gitxsan VR education project, BC, Canada<br>
 2025.10 64th Tamna Cultural Festival, special exhibition 「Nature and Divinity」, participating artist (Team Stone Collective), Unknown Movement Studio, Jeju — Jeju Special Self-Governing Province, UNITAR Jeju International Training Center, UNESCO<br>
 2025 Epispace, Lee Jung-seop Street WebAR tour: planning, development, and operation by Sooryun Yoon — selected as a Jeju Preliminary Tourism Venture<br>
@@ -291,8 +296,13 @@ ETRI, Research Assistant — Scenario Analysis and Visualization for Visual-to-A
     'work_woongdee.credit': `2026 · AI animation short · 4'20" · no dialogue<br>Directed by Sooryun Yoon · Produced by Epispace`,
     'work_woongdee.synopsis': `A person who has lost their way meets Woongdee, a light visible only through the camera, in a puddle in a rainy city. Woongdee crossed from the sea of Jeju as vapor, keeps under the surface the things people left behind, and waits for their owners. Following Woongdee as it returns a lost balloon to a child, he remembers what he loved — the joy of catching a light as it passes — and in the moment it is no longer needed, Woongdee quietly thins away.`,
     'work_woongdee.note': `Production note: generative AI is used as an aid the maker directs. The world, structure, direction, and edit are the artist’s, Sooryun Yoon.`,
-    'work_unreflected.line': `A mixed-reality installation met only on the water’s surface — part 1, Bijarim fieldwork (July 2027); part 2, a Jeju exhibition (October 2027).`,
-    'work_unreflected.body': `Not gone — not yet reflected. The work tests identity on two surfaces: 169.5 days of rain in Vancouver, and Bijarim.<br><br>Five puddles: sea, city, forest, person, mirror. Point a phone’s WebAR at the water and Woongdee appears. Lift an object, read the sentence left by the person ahead, and send it on. At the last puddle, the mirror, you see your own face and leave one sentence.<br><br>The technology is a constraint, not a tool. Woongdee is visible only through the camera, and disappears when the screen is lowered.`,
+    'work_woongdee.festivals': `<strong>Official selection — 3 festivals</strong><br>
+ANIMA-KECH — Marrakech, Morocco · AI Animation · selected 11/10, held 12/18–19<br>
+The AI in Anime — Las Vegas, USA · Anime · screening 11/20<br>
+Video Hackers Film Festival — Italy · AI<br>
+Official account: <a href="https://www.instagram.com/0oo00oog/" target="_blank" rel="noopener noreferrer">@0oo00oog</a>`,
+    'work_unreflected.line': `Coming soon.`,
+    'work_unreflected.body': `Details of this project are not public yet.`,
 
     /* ── work1 : Opaque Gaze ──────────────────────────── */
     'work1.meta': `<b>Development Period:</b> 2021.7.20 ~ 2021.11.6 (110 days)<br>
