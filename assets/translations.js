@@ -255,7 +255,7 @@ VR Hand Tracking 기술을 적용하여 컨트롤러 없이도 손의 움직임�
     /* ── CV ──────────────────────────────────────────── */
     'cv.bio': `Media artist working with mixed reality, water surfaces and reflection. Based in Vancouver / Jeju. Founder of Epispace.`,
 
-    'cv.education': `Sogang University, M.Eng. in Art &amp; Technology 2021.09 ~ 2023.08<br>
+    'cv.education': `Sogang University, Master of Arts and Science (M.A.S.) in Art &amp; Technology 2021.09 ~ 2023.08<br>
 Sungshin Women's University, B.F.A. in Sculpture 2012.02 ~ 2018.02<br>
 Korea Radio Promotion Association, XR Graphic Artist Certificate 2021.04 ~ 2021.08<br>
 Medici Education Center, VR/AR/MR Convergent Content Developer Program 2020.05 ~ 2020.11`,
