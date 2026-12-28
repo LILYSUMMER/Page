@@ -78,7 +78,7 @@ function render(lang) {
   <link rel="icon" href="${root}assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="${root}assets/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${root}assets/site.css">
-  <script defer src="${root}assets/site.js"></script>${home || id === 'CV' ? `\n  <script type="application/ld+json">${JSON.stringify(person)}</script>` : ''}
+  <script defer src="${root}assets/site.js"></script>${home ? `\n  <script type="module" src="${root}assets/water.js"></script>` : ''}${home || id === 'CV' ? `\n  <script type="application/ld+json">${JSON.stringify(person)}</script>` : ''}
 </head>
 <body class="${home ? 'home' : 'interior'}">
 <a href="#main" class="skip">${t('Skip to content', '본문 바로가기')}</a>
