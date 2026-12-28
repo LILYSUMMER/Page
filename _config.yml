@@ -1,0 +1,19 @@
+# Keep the unpublished draft, legacy demo pages and their files out of the
+# GitHub Pages build. The portfolio itself is pre-rendered by _src/build.mjs.
+exclude:
+  - README.md
+  - sample/
+  - components.html
+  - work.html
+  - work_unreflected.html
+  - assets/images/works/unreflected-ar.jpg
+  - assets/images/works/unreflected-plan.png
+  - assets/images/works/unreflected-puddles.png
+  - assets/images/works/unreflected-sim.jpg
+  - assets/translations.js
+  - assets/i18n.js
+  - main.3f6952e4.css
+  - main.3f6952e4.css.gz
+  - main.70a66962.js
+  - main.70a66962.js.gz
+  - main.70a66962.map
