@@ -66,7 +66,11 @@ for file, page in site.items():
         assert "iframe" not in page.tags
     if file.name in ("works.html", "contact.html", "work_epispace.html", "work_reflections.html"):
         company = "https://epispace.kr/" + ("en/" if lang == "en" else "")
-        assert {company, company + "campaigns.html", company + "virtual-ooh-ar.html"} <= set(page.urls())
+        home = "https://epispace.kr/" + ("ko/" if lang == "ko" else "")
+        assert {home, company + "campaigns.html", company + "virtual-ooh-ar.html"} <= set(page.urls())
+    if file.name == "CV.html":
+        for label in ("2024.11", "2024.07", "2024.02", "Vancouver Salon" if lang == "en" else "밴쿠버 살롱"):
+            assert label in file.read_text(encoding="utf-8"), (file, label)
 
 for src, _, _ in json.loads(Path("_src/images.json").read_text()).values():
     assert Path(src).is_file(), src

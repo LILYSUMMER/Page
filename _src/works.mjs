@@ -20,7 +20,7 @@ export const works = [
     id: 'work_mirror', title: 'Find your wave',
     year: '2023', type: ['Mixed reality · Solo exhibition', '혼합현실 · 개인전'],
     role: ['Artist · Concept, 3D, water shaders & interaction', '작가 · 기획, 3D, 물 셰이더, 상호작용 개발'],
-    cover: 'mirror_f 2.png', hero: 'mirror02.png',
+    cover: 'mirror_f 2.png', hero: 'wave-detail',
     intro: ['In a digital mirror, visitors touch the surface of their own face and watch it break into waves.', '디지털 거울 앞에서 관람자는 자신의 얼굴에 손을 뻗는다. 손이 닿은 자리에 파문이 인다.'],
     note: [
       'Mirror of the Unseen Body brings a sculpted face and a virtual reflection into the same room. With hand tracking, an action on the physical object changes its virtual counterpart. What makes the face on the other side feel like our own?',
@@ -33,7 +33,7 @@ export const works = [
     id: 'work_mongolia', title: ['Nature & Divinity', '자연과 신성'],
     year: '2025', type: ['Field research · Installation', '현장 연구 · 설치'],
     role: ['Research, sculpture, digital archive & exhibition planning', '리서치 기획 · 조각 · 디지털 아카이빙 · 전시 기획'],
-    cover: 'works/tamra-01.jpg', hero: 'works/tamra-03.jpg',
+    cover: 'works/tamra-01.jpg',
     intro: ['What do Jeju’s dol hareubang and the stone figures of the Mongolian steppe have in common?', '제주의 돌하르방과 몽골 초원의 오래된 석상은 어떤 이야기를 공유할까?'],
     note: [
       'I travelled 2,000 kilometres with Mongolian artists, studying the stories people tell about stone figures. The fieldwork became a collection of sculptures, 3D scans and accounts of the journey, exhibited with Stone Collective at the 64th Tamna Cultural Festival in Jeju.',
@@ -70,7 +70,7 @@ export const works = [
     credit: ['In development since January 2026 · Unity 3D, Meta Quest, audio archiving.', '2026년 1월부터 진행 중 · Unity 3D, Meta Quest, 오디오 아카이빙.'],
   },
   {
-    id: 'work_reflections', title: 'Reflections in the Rain',
+    id: 'work_reflections', title: ['Reflections in the Rain', '빗속의 반영 · Reflections in the Rain'],
     year: '2026', type: ['WebAR demo · Vancouver', 'WebAR 데모 · 밴쿠버'],
     role: ['Concept, development & demonstration', '기획 · 개발 · 시연'],
     cover: 'works/reflections-ooh.jpg',
@@ -131,7 +131,7 @@ export const works = [
   },
   {
     id: 'work1', title: ['Opaque Gaze', '불투명한 시선'], year: '2021',
-    type: ['VR media art', 'VR 미디어아트'], cover: 'work01-hover2.jpg',
+    type: ['VR media art', 'VR 미디어아트'], cover: 'work01-hover2.jpg', hero: 'project1-4.jpg',
     intro: ['Inside a VR gallery, two visitors write a sentence together using words revealed by the distance between them.', '가상의 전시장에서 두 관람자가 서로의 거리에 따라 드러나는 단어로 문장을 완성한다.'],
     gallery: ['project1-1.jpg', ['project1-2.png', 'Gaze_poster.jpg'], 'work1.meta', '@MjtESU8spXU', ['project1-3.png', 'project1-4.jpg'], 'work1.essay', 'work1.note', 'work1.credit'],
   },

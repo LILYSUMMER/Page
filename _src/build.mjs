@@ -29,6 +29,7 @@ function render(lang) {
   const path = ko ? 'ko/' : ''
   const root = ko ? '../' : './'
   const company = `https://epispace.kr/${ko ? '' : 'en/'}`
+  const studioHome = ko ? 'https://epispace.kr/ko/' : 'https://epispace.kr/'
   const name = t('Sooryun Yoon', '윤수련')
   const roles = t('Media artist & creative technologist', '미디어 아티스트 · 크리에이티브 테크놀로지스트')
   const bio = t('Sooryun Yoon is a media artist and creative technologist based in Vancouver and Jeju. She directs films and creates mixed reality installations.', '윤수련은 밴쿠버와 제주를 기반으로 영화 연출과 혼합현실 설치 작업을 하는 미디어 아티스트이자 크리에이티브 테크놀로지스트다.')
@@ -42,7 +43,7 @@ function render(lang) {
   const services = () => `<aside class="services">
     <h2>${t('Commercial projects', '상업 프로젝트')}</h2>
     <p>${t('For location-based AR and virtual outdoor advertising, visit my studio, Epispace.', '장소 기반 AR과 가상 옥외광고 프로젝트는 제가 설립한 에피스페이스에서 만나보세요.')}</p>
-    <div class="links">${external(company, 'Epispace')}
+    <div class="links">${external(studioHome, 'Epispace')}
     ${external(company + 'campaigns.html', t('Campaign concepts', '광고 콘셉트'))}
     ${external(company + 'virtual-ooh-ar.html', t('Virtual OOH &amp; AR', '가상 옥외광고 · AR'))}</div>
   </aside>`
@@ -96,7 +97,7 @@ ${body}
 <footer>
   <a href="index.html" aria-label="${nav.index}">${mark}</a>
   <span>© Sooryun Yoon</span>
-  <a href="${company}">Epispace ${arrow('out')}</a>
+  <a href="${studioHome}">Epispace ${arrow('out')}</a>
   <a href="contact.html">${nav.contact} ${arrow()}</a>
 </footer>
 </body>
@@ -151,7 +152,7 @@ ${body}
     ${image('profil2.jpg', t('Sooryun Yoon reflected in a tall mirror', '거울에 비친 윤수련'))}
     <div><p class="eyebrow">${t('Artist statement', '작가 노트')}</p>
       <h2>${t('What can a reflection leave out?', '반사된 모습에는 무엇이 빠져 있을까?')}</h2>
-      <p>${t('I started with sculpture, stretching thin layers of material between people and the things they look at. Now I work with headsets, mirrors and puddles. I’m interested in what changes when the person looking becomes part of the image.', '조각을 하면서 사람과 그 사람이 바라보는 대상 사이에 얇은 막을 펼쳤습니다. 지금은 헤드셋과 거울, 물웅덩이로 작업합니다. 바라보는 사람이 이미지의 일부가 될 때 무엇이 달라지는지 궁금합니다.')}</p>
+      <p>${t('I began with sculpture. In <a class="inline" href="work_mirror.html">Find your wave</a>, visitors reach for their own face in a digital mirror. Three years later, in <a class="inline" href="work_woongdee.html">WOONGDEE</a>, a camera finds a small light in a Vancouver puddle. The medium changed from mixed reality to film. The question stayed with me: what do we see when we look at ourselves?', '조각에서 출발했습니다. <a class="inline" href="work_mirror.html">〈Find your wave〉</a>에서 관람자는 디지털 거울 속 자신의 얼굴에 손을 뻗습니다. 3년 뒤, <a class="inline" href="work_woongdee.html">〈WOONGDEE〉</a>의 카메라는 밴쿠버의 물웅덩이에서 작은 빛을 발견합니다. 혼합현실에서 영화로 매체는 바뀌었지만, 질문은 남았습니다. 우리는 자신을 바라볼 때 무엇을 볼까요?')}</p>
       <div class="links"><a class="line-link" href="CV.html">${t('Artist CV', '작가 약력')} ${arrow()}</a><a class="line-link" href="contact.html">${nav.contact} ${arrow()}</a></div>
     </div>
   </section>`)
@@ -174,7 +175,7 @@ ${body}
       <div><p class="eyebrow">${t('Artist CV', '작가 약력')}</p>
         <h1>${name}</h1>
         <p>${bio}</p>
-        <p>${t('Her practice asks how a surface changes what we see, from the skin of a sculpture to the screen of a headset. She founded', '조각의 표면부터 헤드셋 화면까지, 시선 앞에 놓인 막이 보는 경험을 어떻게 바꾸는지 탐구한다. 장소 기반 AR 스튜디오')} <a class="inline" href="${company}">${t('Epispace', '에피스페이스')}</a>${t(', a studio for location-based augmented reality.', '를 설립했다.')}</p>
+        <p>${t('Her practice asks how a surface changes what we see, from the skin of a sculpture to the screen of a headset. She founded', '조각의 표면부터 헤드셋 화면까지, 시선 앞에 놓인 막이 보는 경험을 어떻게 바꾸는지 탐구한다. 장소 기반 AR 스튜디오')} <a class="inline" href="${studioHome}">${t('Epispace', '에피스페이스')}</a>${t(', a studio for location-based augmented reality.', '를 설립했다.')}</p>
         <a class="line-link" href="contact.html">${nav.contact} ${arrow()}</a>
       </div>
       ${image('profil3.jpg', t('Sooryun Yoon walking by the sea', '바닷가를 걷는 윤수련'), true)}

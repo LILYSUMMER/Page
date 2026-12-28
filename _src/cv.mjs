@@ -1,6 +1,21 @@
 // [date, English, Korean, optional publication or project URL]
 export const cv = [
   {
+    title: ['Professional experience', '실무 경력'],
+    rows: [
+      ['2024.11–', 'Epispace · Founder and technical lead · Designed, built and operated the Lee Jung-seop Street WebAR tour with local shops in 2025.', '에피스페이스 창업·기술 총괄 · 2025년 제주 이중섭거리 WebAR 투어 기획·개발 및 지역 상점 연계 운영', 'work_epispace.html'],
+      ['2024.07–10', 'JD Digital Studio · Project planner · Media art and interactive content, from planning through installation', '제이디디지털스튜디오 · 미디어아트 및 인터랙티브 콘텐츠 기획·설치 진행'],
+      ['2024.02–06', 'GIANTSTEP · R&D engineer · Virtual, augmented and extended reality', '자이언트스텝 · VR·AR·XR 연구개발'],
+    ],
+  },
+  {
+    title: ['Current projects & community', '진행 중인 작업과 커뮤니티'],
+    rows: [
+      ['2026–', 'Gitxsan Indigenous Heritage · VR educational project in development, British Columbia, Canada', '깃산 구전 유산 VR 교육 프로젝트 진행 중, 캐나다 브리티시컬럼비아', 'work_gitxsan.html'],
+      ['2026', 'Vancouver Salon · Host of a small peer critique group for AI video makers', '밴쿠버 살롱 · AI 영상 제작자들의 소규모 상호 비평 모임 기획·진행'],
+    ],
+  },
+  {
     title: ['Exhibitions & recognition', '전시 및 수상'],
     rows: [
       ['2026', 'WOONGDEE: Still Here, Unreflected · Director · Official selection at ANIMA-KECH, The AI in Anime and Video Hackers Film Festival', '〈WOONGDEE: Still Here, Unreflected〉 감독 · ANIMA-KECH, The AI in Anime, Video Hackers Film Festival 공식 선정', 'work_woongdee.html'],
@@ -22,10 +37,8 @@ export const cv = [
     ],
   },
   {
-    title: ['Experience & research', '경력 및 연구'],
+    title: ['Research', '연구'],
     rows: [
-      ['2026–', 'Gitxsan Indigenous Heritage · VR educational project in development, British Columbia, Canada', '깃산 구전 유산 VR 교육 프로젝트 진행 중, 캐나다 브리티시컬럼비아', 'work_gitxsan.html'],
-      ['2025', 'Epispace · Founder and technical lead · Design, development and operation of the Lee Jung-seop Street WebAR tour, Jeju', '에피스페이스 창업 및 기술 총괄 · 제주 이중섭거리 WebAR 투어 기획·개발·운영', 'work_epispace.html'],
       ['2023.07–08', 'KOCCA · Research assistant, digital open repository and integrated conservation management system linking physical and virtual environments', 'KOCCA 실가상 연계 디지털 개방형 수장고 및 소장작품 보존 통합 관리 시스템 개발 연구보조원'],
       ['2021.09–2023.08', 'XR Professional Workforce Development Program · Research assistant', '가상증강현실 전문인력양성사업 연구보조원'],
       ['2022.09–11', 'ETRI · Research assistant, user scenarios and prototypes for visual-to-audio conversion technology', 'ETRI 시각-청각 변환 기술의 사용자 적용 시나리오 및 형상 개발 연구보조원'],
