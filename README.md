@@ -16,11 +16,16 @@ server serves the entire checkout and is for development only.
   stills. `_src/archive.mjs` retains the longer statements and essays.
 - `_src/cv.mjs` contains dated records, including links to publications.
 - `_src/build.mjs` renders shared layouts, metadata, localized navigation and
-  the sitemap. Edit `origin` there if the GitHub Pages address changes.
+  the sitemap. Its `chapters` list pairs each homepage passage with a work
+  and a photograph. Edit `origin` there if the GitHub Pages address changes.
 - `_src/images.json` maps original filenames to browser assets and intrinsic
   dimensions. `assets/views/` contains resized WebP copies of larger originals.
 - `assets/site.css` and `assets/site.js` are shared by both editions.
   Newsreader and DM Sans are self-hosted under their included OFL licenses.
+- `assets/water.js` runs on the homepage only. Pointer movement and taps
+  sample small areas of the featured still, matching its CSS crop. Reduced
+  motion leaves the still undistorted and shows the three chapters in order
+  without pinning the photographs or animating the waterline.
 
 Run `node _src/build.mjs` with Node 22 or newer after changing content.
 Commit the generated HTML and sitemap with the source. For read-only checks:
@@ -28,6 +33,7 @@ Commit the generated HTML and sitemap with the source. For read-only checks:
 ```sh
 node _src/build.mjs --check
 node --check assets/site.js
+node --check assets/water.js
 python3 _src/check.py
 ```
 

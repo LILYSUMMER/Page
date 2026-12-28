@@ -120,6 +120,33 @@ ${body}
     </a>
   </article>`
 
+  const chapters = [
+    {
+      id: 'sculpture', work: byId('work6'), medium: t('Sculpture', '조소'),
+      photo: 'project6-2.jpg',
+      alt: t('Translucent vinyl stretched across timber frames in a gallery', '전시장 나무 틀에 반투명한 비닐을 씌운 설치 작업'),
+      heading: t('A thin <em>skin</em>', '얇은 막'),
+      text: t('I began with sculpture. Stretch a sheet of vinyl over a wooden frame and you see two things at once: the room beyond it and the surface in the way.',
+        '조소에서 출발했습니다. 나무 틀에 반투명한 비닐을 씌우자 두 가지가 한눈에 들어왔습니다. 저 너머의 방과 그 방을 흐리게 하는 막.'),
+    },
+    {
+      id: 'xr', work: byId('work_mirror'), medium: t('XR · Mixed reality', 'XR · 혼합현실'),
+      photo: 'mirror02.png',
+      alt: t('A hand sends waves across a blue digital face', '손이 닿자 푸른 얼굴 위로 번지는 파문'),
+      heading: t('A <em>ripple</em>', '손끝의 파문'),
+      text: t('What if the surface could feel a hand? A visitor touches a sculpted face. In the digital mirror, a ripple passes through their reflection.',
+        '막이 손길을 느낄 수 있다면 어떨까요? 관람자가 조각된 얼굴에 손을 대면 디지털 거울 속 자신의 얼굴에 파문이 번집니다.'),
+    },
+    {
+      id: 'film', work: byId('work_woongdee'), medium: t('AI film', 'AI 영화'),
+      photo: 'works/woongdee-still-02.jpg',
+      alt: t('A fingertip touches Woongdee on a phone screen held over a puddle', '물웅덩이 위로 든 휴대폰 화면 속 웅디에게 닿는 손끝'),
+      heading: t('A small <em>light</em>', '작은 빛'),
+      text: t('The mirror is a puddle now. To the eye, a wet street. Through the camera, a small light waiting beneath the water.',
+        '이제 거울은 물웅덩이입니다. 맨눈에는 비에 젖은 거리만 보입니다. 카메라를 들면 수면 아래에서 기다리던 작은 빛이 보입니다.'),
+    },
+  ]
+
   page('index', `${name} — ${roles}`, bio, featured[0].hero, `
   <section class="hero" aria-label="${t('Featured works', '대표작')}">
     <div class="stills" aria-hidden="true">
@@ -129,7 +156,7 @@ ${body}
       <p class="eyebrow">${esc(roles)}</p>
       <h1 lang="en">Sooryun <em>Yoon</em></h1>
       <p class="intro">${t('I direct films and create mixed reality installations.<br>Based in Vancouver and Jeju.', '밴쿠버와 제주를 기반으로 영화를 연출하고<br>혼합현실 설치 작업을 합니다.')}</p>
-      <a class="line-link" href="#selected">${t('Selected works', '대표 작업')} ${arrow('down')}</a>
+      <a class="line-link" href="#passage">${t('Explore my work', '작업 따라가기')} ${arrow('down')}</a>
     </div>
     <div class="sequence">
       <div class="caption" aria-live="polite" aria-atomic="true">
@@ -144,6 +171,20 @@ ${body}
       </div>
     </div>
   </section>
+  <section class="passage" id="passage" aria-label="${t('From sculpture to XR and AI film', '조소에서 XR과 AI 영화로')}">
+    <nav class="timeline" aria-label="${t('Chapters', '작업의 흐름')}">
+      ${chapters.map(({ id, work, medium }) => `<a href="#${id}" aria-label="${work.year} · ${medium}">${work.year}</a>`).join('\n      ')}
+    </nav>
+    ${chapters.map(({ id, photo, alt, work, medium, heading, text }) => `<div class="chapter">
+      <div class="exposure">${image(photo, alt)}</div>
+      <div class="voice" id="${id}">
+        <p class="eyebrow">${medium} · ${work.year}</p>
+        <h2>${heading}</h2>
+        <p>${text}</p>
+        <a class="line-link" href="${href(work)}">${id === 'film' ? 'WOONGDEE' : title(work)} ${arrow('out')}</a>
+      </div>
+    </div>`).join('\n    ')}
+  </section>
   <section class="wrap section" id="selected">
     <div class="section-title"><h2>${t('Selected works', '대표 작업')}</h2><a class="line-link" href="works.html">${t('All works', '전체 작업')} ${arrow()}</a></div>
     <div class="grid">${[...featured, byId('work_epispace')].map(work => card(work)).join('\n')}</div>
@@ -152,7 +193,8 @@ ${body}
     ${image('profil2.jpg', t('Sooryun Yoon reflected in a tall mirror', '거울에 비친 윤수련'))}
     <div><p class="eyebrow">${t('Artist statement', '작가 노트')}</p>
       <h2>${t('What can a reflection leave out?', '반사된 모습에는 무엇이 빠져 있을까?')}</h2>
-      <p>${t('I began with sculpture. In <a class="inline" href="work_mirror.html">Find your wave</a>, visitors reach for their own face in a digital mirror. Three years later, in <a class="inline" href="work_woongdee.html">WOONGDEE</a>, a camera finds a small light in a Vancouver puddle. The medium changed from mixed reality to film. The question stayed with me: what do we see when we look at ourselves?', '조각에서 출발했습니다. <a class="inline" href="work_mirror.html">〈Find your wave〉</a>에서 관람자는 디지털 거울 속 자신의 얼굴에 손을 뻗습니다. 3년 뒤, <a class="inline" href="work_woongdee.html">〈WOONGDEE〉</a>의 카메라는 밴쿠버의 물웅덩이에서 작은 빛을 발견합니다. 혼합현실에서 영화로 매체는 바뀌었지만, 질문은 남았습니다. 우리는 자신을 바라볼 때 무엇을 볼까요?')}</p>
+      <p>${t('Two people can stand in the same room and see different things. I’m interested in what comes between the eye and the world, from a sheet of vinyl to a headset. What happens when we turn our gaze back on ourselves?',
+        '한 공간에 서 있는 두 사람도 서로 다른 것을 봅니다. 비닐 한 장에서 헤드셋까지, 시선과 세상 사이에 놓인 것들에 관심이 있습니다. 그 시선을 우리 자신에게 돌리면 무엇이 보일까요?')}</p>
       <div class="links"><a class="line-link" href="CV.html">${t('Artist CV', '작가 약력')} ${arrow()}</a><a class="line-link" href="contact.html">${nav.contact} ${arrow()}</a></div>
     </div>
   </section>`)

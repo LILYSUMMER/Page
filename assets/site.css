@@ -186,6 +186,123 @@ svg { flex-shrink: 0; vertical-align: middle; }
   .controls button:hover { color: var(--ink); background: white; }
 }
 
+/* A continuous essay in normal flow, including without scripting or motion. */
+.passage {
+  --plate: 55vw;
+  --stage: 100svh;
+  --overlap: 0px;
+  background: #0a191f;
+  color: var(--paper);
+}
+.chapter, .passage.immersive { display: grid; grid-template-columns: 55% 45%; }
+.timeline { display: none; }
+.exposure {
+  position: relative;
+  overflow: hidden;
+  min-height: min(78vh, 74vw);
+  background: #152329;
+}
+.exposure img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 42% center;
+}
+/* Frame only the right-hand face in the original XR diptych. */
+.chapter:nth-of-type(2) img {
+  top: 50%;
+  transform: translateY(-50%);
+  min-height: calc(1.1 * var(--plate));
+  object-position: right center;
+}
+.chapter:last-child img { object-position: center; }
+.voice {
+  align-content: center;
+  padding: var(--space) var(--edge);
+  scroll-margin-top: var(--overlap);
+}
+.voice .eyebrow { color: #c1d2d3; }
+.voice h2 { margin: .42em 0 .18em; font-size: clamp(48px, 6.3vw, 128px); line-height: 1; }
+.voice h2:lang(ko) { font-size: clamp(38px, 4.7vw, 92px); margin-block: .5em .3em; }
+.voice p:not(.eyebrow) { max-width: 39ch; font-size: clamp(16px, 1.3vw, 22px); color: #dbe2e2; }
+.voice .line-link { margin-top: clamp(18px, 3vh, 48px); scroll-margin-top: calc(var(--overlap) + 24px); }
+
+/* Only the images and year links pin. The copy scrolls and tabs normally. */
+.immersive .chapter { display: contents; }
+.immersive .exposure, .immersive .timeline {
+  position: sticky;
+  grid-column: 1;
+  grid-row: 1 / 4;
+  align-self: start;
+  top: 0;
+  height: var(--stage);
+  min-height: 0;
+}
+.immersive .exposure::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, rgb(198 236 248 / 38%) var(--waterline, -20%), transparent calc(var(--waterline, -20%) + 6%));
+}
+.immersive .timeline {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  z-index: 1;
+  pointer-events: none;
+  padding: 0 var(--edge) clamp(20px, 4vh, 44px);
+  background: linear-gradient(transparent calc(100% - 150px), rgb(4 15 21 / 83%));
+}
+.timeline a {
+  position: relative;
+  pointer-events: auto;
+  font-size: 13px;
+  letter-spacing: .1em;
+  font-variant-numeric: tabular-nums;
+  padding-block: 12px;
+  text-shadow: 0 1px 4px #07131a;
+}
+.timeline a::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 7px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transition: transform .3s;
+}
+.timeline :is([aria-current], :hover)::after { transform: scaleX(1); }
+.timeline::before, .timeline::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  margin: 0 1.4em 22px;
+  background: rgb(255 255 255 / 42%);
+  order: 1;
+}
+.timeline a:nth-child(2) { order: 1; }
+.timeline a:last-child { order: 2; }
+.immersive .voice {
+  grid-column: 2;
+  min-height: calc(100svh - var(--overlap));
+  padding-block: clamp(36px, 6svh, 96px);
+}
+@media (max-width: 760px) {
+  .passage { --plate: 100vw; --stage: min(44svh, 83vw); --overlap: var(--stage); }
+  .chapter, .passage.immersive { grid-template-columns: 1fr; }
+  .exposure { min-height: 78vw; }
+  .voice { padding-block: 44px 64px; }
+  .voice h2 { font-size: clamp(48px, 12vw, 72px); }
+  .voice .eyebrow { font-size: 11px; }
+  .immersive .voice { grid-column: 1; }
+  .immersive .chapter:first-of-type .voice { grid-row: 1; margin-top: var(--overlap); }
+  .immersive .chapter:nth-of-type(2) .voice { grid-row: 2; }
+  .immersive .chapter:last-child .voice { grid-row: 3; }
+  .immersive .timeline { padding-bottom: 8px; }
+}
+
 /* Work index and home selection */
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(44px, 5vw, 80px) 3vw; }
 .thumbnail { overflow: hidden; background: #e2e3df; aspect-ratio: 1.58; }

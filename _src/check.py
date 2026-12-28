@@ -61,6 +61,12 @@ for file, page in site.items():
             assert target in site, (file, url)
         if parts.fragment:
             assert parts.fragment in site[target].ids, (file, url)
+    if file.name == "index.html":
+        links = [a["href"] for a in page.tags["a"]]
+        start = links.index("#sculpture")
+        story = ["#sculpture", "#xr", "#film", "work6.html", "work_mirror.html", "work_woongdee.html"]
+        assert links[start:start + len(story)] == story, file
+        assert all(b.get("aria-label") for b in page.tags["button"]), file
     if file.name == "work_gitxsan.html":
         assert len(page.tags["img"]) == 1 and "gitxsan-thumb" in page.tags["img"][0]["src"]
         assert "iframe" not in page.tags
