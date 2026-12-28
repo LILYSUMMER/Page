@@ -73,7 +73,7 @@ svg { flex-shrink: 0; vertical-align: middle; }
 .skip:focus { top: 1em; }
 .wrap, .masthead, footer { width: min(calc(100% - 2 * var(--edge)), 1640px); margin-inline: auto; }
 .section { padding-block: var(--space); }
-.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: clamp(30px, 4vw, 72px); }
+.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: clamp(30px, 4vw, 72px); overflow-wrap: normal; }
 .eyebrow, .index, .project-end > a:last-child span {
   font: 600 13px/1.5 var(--sans);
   letter-spacing: .12em;
@@ -370,6 +370,8 @@ svg { flex-shrink: 0; vertical-align: middle; }
 .cv-list dl > div:last-child { border-bottom: 0; }
 .cv-list dt { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 550; }
 .cv-list dd { font-size: clamp(17px, 1.25vw, 20px); }
+.cv-list dd:lang(ko) { text-wrap: balance; }
+.cv-list .keep { white-space: nowrap; }
 .cv-list .arrow { width: 1em; }
 .contact img { object-position: center 70%; }
 .email { display: inline-flex; align-items: center; font-size: clamp(21px, 2.6vw, 46px); letter-spacing: -.015em; margin: 36px 0 20px; border-bottom: 1px solid; }
@@ -481,6 +483,7 @@ footer .mark { width: 46px; }
   .identity .eyebrow::before { width: 22px; flex-shrink: 0; }
   .identity .intro { font-size: 17px; }
   .identity .line-link { margin-top: 18px; font-size: 15px; }
+  .section-title h1 { font-size: min(17vw, 66px); }
   .section-title h2 { font-size: 9vw; }
   .section-title .line-link { font-size: 14px; gap: 6px; }
   .still-title { text-wrap: balance; }

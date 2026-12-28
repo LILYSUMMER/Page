@@ -225,7 +225,8 @@ ${body}
     ${cv.map(section => `<section class="cv-list">
       <h2>${esc(local(section.title))}</h2>
       <dl>${section.rows.map(([date, en, kr, url]) => {
-        const label = esc(t(en, kr))
+        // Keep Korean names together across punctuation such as ㈜ and &.
+        const label = esc(t(en, kr)).replace(/㈜[가-힣]+|[가-힣]+&amp;[가-힣]+/g, '<span class="keep">$&</span>')
         return `<div><dt>${date}</dt><dd>${url ? `<a href="${url}">${label} ${arrow('out')}</a>` : label}</dd></div>`
       }).join('\n      ')}</dl>
     </section>`).join('\n    ')}
