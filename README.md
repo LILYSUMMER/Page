@@ -20,8 +20,9 @@ server serves the entire checkout and is for development only.
   and a photograph. Edit `origin` there if the GitHub Pages address changes.
 - `_src/images.json` maps original filenames to browser assets and intrinsic
   dimensions. `assets/views/` contains resized WebP copies of larger originals.
-- `assets/site.css` and `assets/site.js` are shared by both editions.
-  Newsreader and DM Sans are self-hosted under their included OFL licenses.
+- `assets/site.css` and `assets/site.js` are shared by both editions. The
+  display faces are Newsreader and Noto Serif KR; body copy uses Source Sans 3
+  and Noto Sans KR. All are self-hosted with OFL notices in `assets/fonts/`.
 - `assets/water.js` runs on the homepage only. Pointer movement and taps
   sample small areas of the featured still, matching its CSS crop. Reduced
   motion leaves the still undistorted and shows the three chapters in order
@@ -36,6 +37,23 @@ node --check assets/site.js
 node --check assets/water.js
 python3 _src/check.py
 ```
+
+### Refresh Korean glyphs
+
+The two Korean WOFF2 files contain the characters used by the site. After
+adding Korean text, rebuild the HTML first, then refresh the subsets with
+[Noto Sans KR](https://github.com/google/fonts/tree/main/ofl/notosanskr)
+and [Noto Serif KR](https://github.com/google/fonts/tree/main/ofl/notoserifkr).
+Download the two `[wght].ttf` files into one folder, keeping their names.
+In a Python virtual environment, run:
+
+```sh
+python3 -m pip install 'fonttools[woff]'
+python3 _src/subset_fonts.py /path/to/font-folder
+```
+
+Commit the updated WOFF2 files, not the original TTFs. Source Sans 3 uses
+the Latin normal and italic WOFF2 files from `@fontsource-variable/source-sans-3`.
 
 The GitHub Pages Jekyll exclusions in `_config.yml` keep legacy templates and
 unpublished material out of the site build. Exclusion is not access control:
