@@ -49,7 +49,7 @@ function refract({ ctx, source, output, strength }, time) {
   // A travelling packet of waves. The leading edge spreads, slows and
   // loses energy; the short ripples behind it catch a little light.
   const front = 9 + time * (265 - 83 * time)
-  const energy = strength * (1 - time) ** 1.4
+  const energy = strength * (1 - time) ** 1.15
   for (let ring = 0; ring < slope.length; ring++) {
     const r = ring / resolution
     const d = r - front
@@ -80,7 +80,7 @@ function refract({ ctx, source, output, strength }, time) {
       const b = a + width * 4
       const above = source[a] + fx * (source[a + 4] - source[a])
       const below = source[b] + fx * (source[b + 4] - source[b])
-      pixels[i * 4 + c] = above + fy * (below - above) + wave * 27
+      pixels[i * 4 + c] = above + fy * (below - above) + wave * 43
     }
     pixels[i * 4 + 3] = source[index + 3] * Math.min(1, Math.abs(wave) * 6)
   }
@@ -121,7 +121,7 @@ function disturb(event) {
   if (!patch) return
   distance ??= distanceField()
   last = { start, x, y }
-  drops.add({ ...patch, start, strength: tap ? 1.35 : 1 })
+  drops.add({ ...patch, start, strength: tap ? 1.6 : 1.18 })
   if (!frame) frame = requestAnimationFrame(draw)
 }
 
