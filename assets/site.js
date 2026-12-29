@@ -104,7 +104,6 @@ document.addEventListener('click', event => {
   if (!link) return
   let action
   if (link.protocol === 'mailto:') action = 'artist_email'
-  else if (link.protocol === 'tel:') action = 'artist_phone'
   else if (link.hostname === 'epispace.kr') action = 'studio_visit'
   else if (link.hostname === 'youtu.be') action = 'watch_video'
   else if (link.hasAttribute('hreflang')) action = 'change_language'

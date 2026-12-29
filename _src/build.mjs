@@ -5,7 +5,7 @@ import { cv } from './cv.mjs'
 
 const images = JSON.parse(readFileSync(new URL('images.json', import.meta.url)))
 const origin = 'https://lilysummer.github.io/Page/'
-const email = 'sooryeonyoun@gmail.com'
+const email = 'sooryunca@gmail.com'
 const instagram = 'https://www.instagram.com/sooryeon_art/'
 const linkedin = 'https://www.linkedin.com/in/sooryun-yoon-ca/'
 const esc = text => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
@@ -34,6 +34,7 @@ function render(lang) {
   const roles = t('Media artist & creative technologist', '미디어 아티스트 · 크리에이티브 테크놀로지스트')
   const bio = t('Sooryun Yoon is a media artist and creative technologist based in Vancouver and Jeju. She directs films and creates mixed reality installations.', '윤수련은 밴쿠버와 제주를 기반으로 영화 연출과 혼합현실 설치 작업을 하는 미디어 아티스트이자 크리에이티브 테크놀로지스트다.')
   const nav = {index: t('Home', '홈'), works: t('Works', '작업'), CV: t('CV', '약력'), contact: t('Contact', '연락처')}
+  const emailArtist = t('Email the artist', '작가에게 메일 보내기')
   const href = work => work.external ?? `${work.id}.html`
   const title = work => esc(local(work.title))
   const image = (file, alt = '', eager = false) => {
@@ -98,7 +99,7 @@ ${body}
   <a href="index.html" aria-label="${nav.index}">${mark}</a>
   <span>© Sooryun Yoon</span>
   <a href="${studioHome}">Epispace ${arrow('out')}</a>
-  <a href="contact.html">${nav.contact} ${arrow()}</a>
+  <a href="mailto:${email}">${t('Email', '이메일')} ${arrow('out')}</a>
 </footer>
 </body>
 </html>
@@ -195,7 +196,7 @@ ${body}
       <h2>${t('What can a reflection leave out?', '반사된 모습에는 무엇이 빠져 있을까?')}</h2>
       <p>${t('Two people can stand in the same room and see different things. I’m interested in what comes between the eye and the world, from a sheet of vinyl to a headset. What happens when we turn our gaze back on ourselves?',
         '한 공간에 서 있는 두 사람도 서로 다른 것을 봅니다. 비닐 한 장에서 헤드셋까지, 시선과 세상 사이에 놓인 것들에 관심이 있습니다. 그 시선을 우리 자신에게 돌리면 무엇이 보일까요?')}</p>
-      <div class="links"><a class="line-link" href="CV.html">${t('Artist CV', '작가 약력')} ${arrow()}</a><a class="line-link" href="contact.html">${nav.contact} ${arrow()}</a></div>
+      <div class="links"><a class="line-link" href="CV.html">${t('Artist CV', '작가 약력')} ${arrow()}</a><a class="line-link" href="mailto:${email}">${emailArtist} ${arrow('out')}</a></div>
     </div>
   </section>`)
 
@@ -218,7 +219,7 @@ ${body}
         <h1>${name}</h1>
         <p>${bio}</p>
         <p>${t('Her practice asks how a surface changes what we see, from the skin of a sculpture to the screen of a headset. She founded', '조각의 표면부터 헤드셋 화면까지, 시선 앞에 놓인 막이 보는 경험을 어떻게 바꾸는지 탐구한다. 장소 기반 AR 스튜디오')} <a class="inline" href="${studioHome}">${t('Epispace', '에피스페이스')}</a>${t(', a studio for location-based augmented reality.', '를 설립했다.')}</p>
-        <a class="line-link" href="contact.html">${nav.contact} ${arrow()}</a>
+        <a class="line-link" href="mailto:${email}">${emailArtist} ${arrow('out')}</a>
       </div>
       ${image('profil3.jpg', t('Sooryun Yoon walking by the sea', '바닷가를 걷는 윤수련'), true)}
     </section>
@@ -239,7 +240,6 @@ ${body}
       <div><p class="eyebrow">${name}</p><h1>${nav.contact}</h1>
         <p>${inquiries}</p>
         <a class="email" href="mailto:${email}">${email} ${arrow('out')}</a>
-        <a class="phone" href="tel:+821085133668">+82 10 8513 3668</a>
         <div class="links">${external(instagram, 'Instagram')}${external(linkedin, 'LinkedIn')}${external('https://twitter.com/LILYsooo', 'X')}</div>
       </div>
       ${image('profil2.jpg', t('Sooryun Yoon, mirror self-portrait', '윤수련의 거울 자화상'), true)}
@@ -298,7 +298,7 @@ ${body}
     ${film ? filmCredits() : ''}
     ${work.id === 'work_NAU' ? external('https://opensea.io/collection/nau-season1', 'NAU · OpenSea') : ''}
     <div class="project-end">
-      <a class="line-link" href="contact.html">${t('Contact the artist', '작가에게 연락하기')} ${arrow()}</a>
+      <a class="line-link" href="mailto:${email}?subject=${encodeURIComponent(local(work.title))}">${emailArtist} ${arrow('out')}</a>
       <a href="${href(next)}"><span>${t('Next work', '다음 작품')}</span> ${title(next)} ${arrow()}</a>
     </div>
   </article>`)

@@ -375,7 +375,6 @@ svg { flex-shrink: 0; vertical-align: middle; }
 .cv-list .arrow { width: 1em; }
 .contact img { object-position: center 70%; }
 .email { display: inline-flex; align-items: center; font-size: clamp(21px, 2.6vw, 46px); letter-spacing: -.015em; margin: 36px 0 20px; border-bottom: 1px solid; }
-.phone { display: block; width: max-content; }
 
 /* Exhibition and film documentation */
 .project { padding-top: 44px; }

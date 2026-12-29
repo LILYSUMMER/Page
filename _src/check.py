@@ -47,13 +47,18 @@ for file, page in site.items():
         assert len(page.tags[tag]) == 1, (file, tag)
     assert any(t.get("name") == "description" and t.get("content") for t in page.tags["meta"]), file
     assert {a.get("hreflang") for a in page.tags["a"]} >= {"en", "ko"}, file
+    assert "mailto:sooryunca@gmail.com" in page.urls(), file
+    if file.name == "contact.html":
+        assert ">sooryunca@gmail.com " in file.read_text(encoding="utf-8"), file
     for img in page.tags.get("img", []):
         assert {"alt", "width", "height"} <= img.keys(), (file, img)
     for url in page.urls():
         assert "unreflected" not in url, (file, url)
         parts = urlsplit(url)
         if parts.scheme:
-            assert parts.scheme in ("https", "tel", "mailto"), (file, url)
+            assert parts.scheme in ("https", "mailto"), (file, url)
+            if parts.scheme == "mailto":
+                assert parts.path == "sooryunca@gmail.com", file
             continue
         target = (file.parent / unquote(parts.path)).resolve() if parts.path else file
         assert target.is_file() and target.is_relative_to(root), (file, url)
