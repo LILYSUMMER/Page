@@ -61,7 +61,6 @@ for entry in ElementTree.parse("sitemap.xml").iterfind("s:url", namespaces):
         work = nodes[nodes[url + "#page"]["mainEntity"]["@id"]]
         assert work["creator"]["@id"] == origin + "#artist", file
         assert work.get("image", []) == photos, file
-        assert all(img["alt"] for img in page.tags.get("img", [])), file
 
 assert site and all((root / "ko" / f.name in site and root / f.name in site) for f in site), "Missing translations"
 
@@ -76,7 +75,7 @@ for file, page in site.items():
     if file.name == "contact.html":
         assert ">sooryunca@gmail.com " in file.read_text(encoding="utf-8"), file
     for img in page.tags.get("img", []):
-        assert {"alt", "width", "height"} <= img.keys(), (file, img)
+        assert {"alt", "width", "height"} <= img.keys() and img["alt"].strip(), (file, img)
     for url in page.urls():
         assert "unreflected" not in url, (file, url)
         parts = urlsplit(url)

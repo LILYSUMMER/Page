@@ -131,7 +131,7 @@ ${body}
 
   const card = (work, eager = false) => `<article class="work">
     <a href="${href(work)}">
-      <div class="thumbnail">${image(work.cover, '', eager)}</div>
+      <div class="thumbnail">${image(work.cover, undefined, eager)}</div>
       <h3>${title(work)} ${arrow('out')}</h3>
       <p>${esc(local(work.type))} <span>${work.year}</span></p>
     </a>
