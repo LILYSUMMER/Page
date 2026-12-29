@@ -37,6 +37,13 @@ export const cv = [
     ],
   },
   {
+    title: ['Selected press', '언론 및 학교 소식'],
+    rows: [
+      ['2025.07', 'Halla Ilbo · Interview with Sooryun Yoon on bringing AR to Lee Jung-seop Street (Korean)', '한라일보 · 윤수련 에피스페이스 대표 인터뷰, 이야기와 기술로 서귀포 이중섭거리에 활력을', 'https://s1.ihalla.com/article.php?aid=1752583120774242269'],
+      ['2025.04', 'Sogang University, Art & Technology · Alumna Sooryun Yoon’s studio selected for the tourism venture program (Korean)', '서강대학교 아트&테크놀로지 · 윤수련 졸업생이 창업한 에피스페이스, 관광벤처 공모전 선정', 'https://creative.sogang.ac.kr/서강대-아트테크놀로지-대학원-윤수련-졸업생-관광/'],
+    ],
+  },
+  {
     title: ['Research', '연구'],
     rows: [
       ['2023.07–08', 'KOCCA · Research assistant, digital open repository and integrated conservation management system linking physical and virtual environments', 'KOCCA 실가상 연계 디지털 개방형 수장고 및 소장작품 보존 통합 관리 시스템 개발 연구보조원'],

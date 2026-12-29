@@ -15,6 +15,9 @@ server serves the entire checkout and is for development only.
 - `_src/works.mjs` contains the work index, credits, galleries and featured
   stills. `_src/archive.mjs` retains the longer statements and essays.
 - `_src/cv.mjs` contains dated records, including links to publications.
+- `_src/image-text.mjs` pairs English and Korean descriptions of exhibited
+  images. `_src/seo.mjs` generates linked artist, studio, work and page data
+  and a sitemap of the images actually used on each public page.
 - `_src/build.mjs` renders shared layouts, metadata, localized navigation and
   the sitemap. Its `chapters` list pairs each homepage passage with a work
   and a photograph. Edit `origin` there if the GitHub Pages address changes.
@@ -37,6 +40,20 @@ node --check assets/site.js
 node --check assets/water.js
 python3 _src/check.py
 ```
+
+### Search discovery
+
+Use the case-sensitive URL-prefix property `https://lilysummer.github.io/Page/`
+in Google Search Console. If using HTML-tag verification, add the owner's
+public verification meta tag in the shared head in `_src/build.mjs`, rebuild,
+publish, then verify. Keep that tag after verification. Submit `sitemap.xml`
+and inspect `/Page/` and `/Page/ko/` separately. Neither the sitemap nor a
+successful build confirms indexing.
+
+Crawler preferences belong at `https://lilysummer.github.io/robots.txt`, managed
+in `LILYSUMMER.github.io`, not in this project subdirectory. The training
+opt-outs apply only to compliant crawlers. Google-Extended also affects some
+Gemini uses; it does not disable Google Search.
 
 ### Refresh Korean glyphs
 
